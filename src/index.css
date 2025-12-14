@@ -1,0 +1,41 @@
+body{
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #F5F5F0;
+    
+}
+/* Navbar */
+/* Benner */
+body .benner{
+         
+    display: flex;     
+    align-items: center; /* ដាក់កណ្ដាលត្រង់បញ្ឈរ */
+    margin: auto;
+    width: 90%;
+    height: 92vh;
+    background: url("https://i.pinimg.com/1200x/2b/5f/43/2b5f43b39083af8dffc4b6f0dcebc4c8.jpg");
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+/* Menu */
+.Menu{
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+    
+}
+.allitem{
+    margin: 20px;
+    font-size: 30px;
+    font-weight:bolder;
+}
+#Our-Menu{
+    margin-top: 150px;
+}
+.Imagestyle img{
+    height: 800px;
+}
